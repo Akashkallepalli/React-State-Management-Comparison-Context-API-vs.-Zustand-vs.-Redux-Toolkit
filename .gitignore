@@ -1,0 +1,111 @@
+# =========================
+# Dependencies
+# =========================
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# =========================
+# Build output
+# =========================
+dist/
+build/
+coverage/
+.vite/
+
+# =========================
+# Environment files / secrets
+# =========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Keep example env file
+!.env.example
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# =========================
+# Testing
+# =========================
+coverage/
+test-results/
+playwright-report/
+
+# =========================
+# Bundle visualizer temp/output
+# =========================
+*.stats.html
+stats.html
+
+# =========================
+# Docker local overrides
+# =========================
+docker-compose.override.yml
+
+# =========================
+# Cache files
+# =========================
+.cache/
+.parcel-cache/
+.eslintcache
+
+# =========================
+# Optional archives
+# =========================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# =========================
+# Runtime files
+# =========================
+*.pid
+*.seed
+
+# =========================
+# Keep required submission artifacts
+# DO NOT ignore these
+# =========================
+!profiling/
+!bundle-analysis/
+!RESULTS.md
+!README.md
+!Dockerfile
+!docker-compose.yml
+!context-naive/
+!context-optimized/
+!zustand-version/
+!redux-version/

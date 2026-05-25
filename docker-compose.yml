@@ -1,0 +1,14 @@
+services:
+  shopping-cart-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: shopping-cart-benchmark
+    ports:
+      - "8080:80"
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
